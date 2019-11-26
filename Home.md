@@ -1,8 +1,7 @@
 Welcome to the LVGLBuilder wiki!
 
 ## Internal details: ## 
-* LVGLWidget
-* LVGLObject
-* LVGLProperty
-* LVGLSimulator
-* Qt Model System
+* [LVGLWidget](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLWidget)
+* [LVGLObject](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLObject)
+* [LVGLProperty](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLProperty)
+* [LVGLSimulator](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLSimulator)
