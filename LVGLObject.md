@@ -1,0 +1,1 @@
+LVGLObject class is a c++ wrapper for the `lv_obj_t` type. It contains further properties like name, lock flag and custom styles.
