@@ -1,0 +1,1 @@
+This call hold the information about the current project (created with the new dialog or loaded from json) and also is responsible for saving and loading. As far, only the export of c code is possible within this class but a more convenient and abstract implementation of the export would help to export c++ or python code.
