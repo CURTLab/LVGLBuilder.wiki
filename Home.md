@@ -5,3 +5,6 @@ Welcome to the LVGLBuilder wiki!
 * [LVGLObject](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLObject)
 * [LVGLProperty](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLProperty)
 * [LVGLSimulator](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLSimulator)
+
+## Ideas: ##
+* [DriverGenerator](https://github.com/CURTLab/LVGLBuilder/wiki/DriverGenerator)
