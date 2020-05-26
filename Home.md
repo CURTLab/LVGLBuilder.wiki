@@ -8,6 +8,7 @@ It started as a hobby project but grew very fast. I try to improve this project 
 * [LVGLProperty](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLProperty)
 * [LVGLSimulator](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLSimulator)
 * [LVGLProject](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLProject)
+* [LVGLCustomWidget](https://github.com/CURTLab/LVGLBuilder/wiki/LVGLCustomWidget)
 
 ## Ideas: ##
 * [DriverGenerator](https://github.com/CURTLab/LVGLBuilder/wiki/DriverGenerator)
